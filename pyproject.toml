@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "feedback-analyzer-ai-mcp"
-version = "1.0.12"
+version = "1.0.13"
 readme = "README.md"
 description = "Feedback Analyzer Ai tools for AI agents. Capabilities: analyze feedback, extract themes, sentiment trend. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-feedback-analyzer-ai-mcp = "server:main"
-feedback_analyzer_ai_mcp = "server:main"
+feedback-analyzer-ai-mcp = "feedback_analyzer_ai_mcp.server:main"
+feedback_analyzer_ai_mcp = "feedback_analyzer_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["feedback_analyzer_ai_mcp"]
